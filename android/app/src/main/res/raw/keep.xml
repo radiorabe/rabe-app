@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keep resources that are referenced only from Dart / Flutter code
+     (via string name) and would otherwise be removed by the Android
+     resource shrinker.  -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/ic_notification" />

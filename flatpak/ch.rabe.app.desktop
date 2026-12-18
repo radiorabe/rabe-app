@@ -1,0 +1,16 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+
+Name=RaBe Radio
+Name[de]=RaBe Radio
+Name[fr]=RaBe Radio
+Comment=Live radio player for Radio Bern RaBe
+Comment[de]=Live-Radioplayer für Radio Bern RaBe
+Comment[fr]=Lecteur radio en direct pour Radio Berne RaBe
+Categories=AudioVideo;Audio;Player;
+
+Icon=ch.rabe.app
+Exec=rabe_app
+Terminal=false
+StartupWMClass=rabe_app

@@ -1,0 +1,450 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "RaBe Radio",
+  "@appTitle": { "description": "The application title shown in the app bar and system." },
+
+  "liveLabel": "LIVE",
+  "@liveLabel": { "description": "Badge label indicating live broadcast." },
+
+  "nowPlaying": "Now Playing",
+  "@nowPlaying": { "description": "Header above the currently playing track or show." },
+
+  "liveOnRabe": "Live on RaBe",
+  "@liveOnRabe": { "description": "Fallback text when no metadata is available." },
+
+  "play": "Play",
+  "@play": { "description": "Accessible label for the play button." },
+
+  "pause": "Pause",
+  "@pause": { "description": "Accessible label for the pause button." },
+
+  "playPauseToggle": "Play or pause live radio",
+  "@playPauseToggle": { "description": "Semantic label for the play/pause toggle." },
+
+  "coverArtDescription": "Cover art for the currently playing track",
+  "@coverArtDescription": { "description": "Accessible description for cover art image." },
+
+  "coverArtPlaceholder": "RaBe Radio placeholder image",
+  "@coverArtPlaceholder": { "description": "Accessible description when no cover art is available." },
+
+  "settings": "Settings",
+  "@settings": { "description": "Title of the settings screen." },
+
+  "language": "Language",
+  "@language": { "description": "Label for the language setting." },
+
+  "streamQuality": "Stream Quality",
+  "@streamQuality": { "description": "Label for the stream quality setting." },
+
+  "qualityLow": "Standard (128 kbps)",
+  "@qualityLow": { "description": "Label for low quality stream." },
+
+  "qualityMedium": "High (192 kbps)",
+  "@qualityMedium": { "description": "Label for medium quality stream." },
+
+  "qualityHigh": "Best (320 kbps)",
+  "@qualityHigh": { "description": "Label for high quality stream." },
+
+  "systemDefault": "System default",
+  "@systemDefault": { "description": "Option to follow the system language." },
+
+  "english": "English",
+  "@english": { "description": "English language option." },
+
+  "german": "Deutsch",
+  "@german": { "description": "German language option." },
+
+  "connectionError": "Unable to connect. Please check your network.",
+  "@connectionError": { "description": "Error message when the stream cannot be reached." },
+
+  "retry": "Retry",
+  "@retry": { "description": "Label for the retry button." },
+
+  "unknownArtist": "Unknown artist",
+  "@unknownArtist": { "description": "Fallback when artist metadata is unavailable." },
+
+  "unknownShow": "Unknown show",
+  "@unknownShow": { "description": "Fallback when show metadata is unavailable." },
+
+  "program": "Program",
+  "@program": { "description": "Title for the program schedule screen." },
+
+  "today": "Today",
+  "@today": { "description": "Label for today's date in the program schedule." },
+
+  "tomorrow": "Tomorrow",
+  "@tomorrow": { "description": "Label for tomorrow's date in the program schedule." },
+
+  "onAirNow": "On air now",
+  "@onAirNow": { "description": "Accessibility label for the currently airing show." },
+
+  "noProgramData": "No program data available",
+  "@noProgramData": { "description": "Shown when the schedule is empty." },
+
+  "monday": "Monday",
+  "@monday": { "description": "Day of the week." },
+
+  "tuesday": "Tuesday",
+  "@tuesday": { "description": "Day of the week." },
+
+  "wednesday": "Wednesday",
+  "@wednesday": { "description": "Day of the week." },
+
+  "thursday": "Thursday",
+  "@thursday": { "description": "Day of the week." },
+
+  "friday": "Friday",
+  "@friday": { "description": "Day of the week." },
+
+  "saturday": "Saturday",
+  "@saturday": { "description": "Day of the week." },
+
+  "sunday": "Sunday",
+  "@sunday": { "description": "Day of the week." },
+
+  "liveDjLabel": "LIVE",
+  "@liveDjLabel": { "description": "Badge label when a live DJ is broadcasting." },
+
+  "masterDjLabel": "LIVE",
+  "@masterDjLabel": { "description": "Badge label when a master DJ or external source is connected." },
+
+  "scheduledPlayLabel": "ON AIR",
+  "@scheduledPlayLabel": { "description": "Badge label for automated/scheduled playout." },
+
+  "openNavigation": "Open navigation",
+  "@openNavigation": { "description": "Accessible label for the drawer menu button." },
+
+  "currentShow": "Current show",
+  "@currentShow": { "description": "Label for the currently playing show name." },
+
+  "archive": "Archive",
+  "@archive": { "description": "Title for the archive browsing screen." },
+
+  "archiveLabel": "ARCHIVE",
+  "@archiveLabel": { "description": "Badge label shown on the player when playing archive content." },
+
+  "archiveSelectDate": "Select date",
+  "@archiveSelectDate": { "description": "Accessible label for the date picker in the archive." },
+
+  "archivePreviousDay": "Previous day",
+  "@archivePreviousDay": { "description": "Accessible label for the previous day button." },
+
+  "archiveNextDay": "Next day",
+  "@archiveNextDay": { "description": "Accessible label for the next day button." },
+
+  "archiveYesterday": "Yesterday",
+  "@archiveYesterday": { "description": "Label for yesterday's date." },
+
+  "archiveNoBroadcasts": "No broadcasts found for this date",
+  "@archiveNoBroadcasts": { "description": "Shown when there are no broadcasts for the selected date." },
+
+  "archiveAudioAvailable": "Audio available",
+  "@archiveAudioAvailable": { "description": "Badge indicating audio can be played for this broadcast." },
+
+  "archiveNoAudio": "Audio not available for this broadcast",
+  "@archiveNoAudio": { "description": "Shown when a broadcast has no audio files." },
+
+  "archiveAudioError": "Could not load audio files",
+  "@archiveAudioError": { "description": "Error when fetching audio files fails." },
+
+  "archivePlay": "Play broadcast",
+  "@archivePlay": { "description": "Button label to start playing an archived broadcast." },
+
+  "archivePlayingFrom": "Playing from archive",
+  "@archivePlayingFrom": { "description": "Snackbar prefix when archive playback starts." },
+
+  "archiveBackToLive": "Back to live radio",
+  "@archiveBackToLive": { "description": "Button to switch from archive back to live stream." },
+
+  "archiveSeekBar": "Playback position",
+  "@archiveSeekBar": { "description": "Accessible label for the seek bar slider." },
+
+  "archivePeople": "People",
+  "@archivePeople": { "description": "Label for the people field in broadcast details." },
+
+  "archiveShowDetails": "About this show",
+  "@archiveShowDetails": { "description": "Section header for the show description on the detail page." },
+
+  "archivePlaylist": "Playlist",
+  "@archivePlaylist": { "description": "Section header for the track list." },
+
+  "archiveNoTracks": "No track list available for this broadcast",
+  "@archiveNoTracks": { "description": "Shown when a broadcast has no tracks." },
+
+  "archiveJumpToTrack": "Jump to track",
+  "@archiveJumpToTrack": { "description": "Accessible label for the button to seek to a track position." },
+
+  "archiveTrackNumber": "Track {number}",
+  "@archiveTrackNumber": {
+    "description": "Accessible label with track number.",
+    "placeholders": { "number": { "type": "int" } }
+  },
+
+  "archiveShowPage": "Show page",
+  "@archiveShowPage": { "description": "Accessible label for navigating to a show detail page." },
+
+  "archiveGoBack": "Go back",
+  "@archiveGoBack": { "description": "Accessible label for the back button." },
+
+  "archiveBroadcastDate": "Broadcast from {date}",
+  "@archiveBroadcastDate": {
+    "description": "Date label for a broadcast.",
+    "placeholders": { "date": { "type": "String" } }
+  },
+
+  "archiveNowPlayingTrack": "Now playing: {title} by {artist}",
+  "@archiveNowPlayingTrack": {
+    "description": "Accessibility announcement when jumping to a track.",
+    "placeholders": {
+      "title": { "type": "String" },
+      "artist": { "type": "String" }
+    }
+  },
+
+  "archiveTracksError": "Could not load track list",
+  "@archiveTracksError": { "description": "Error when fetching tracks fails." },
+
+  "viewArchiveShow": "View show details",
+  "@viewArchiveShow": { "description": "Button to navigate from the player to the archive broadcast detail screen." },
+
+  "miniPlayerTapToExpand": "Tap to open player",
+  "@miniPlayerTapToExpand": { "description": "Accessibility hint for the mini player bar." },
+
+  "trackHistoryTitle": "Recently Played",
+  "@trackHistoryTitle": { "description": "Title for the track history popup showing last played songs." },
+
+  "trackHistoryClose": "Close history",
+  "@trackHistoryClose": { "description": "Accessible label for the close button on the track history sheet." },
+
+  "trackHistoryEmpty": "No recently played tracks",
+  "@trackHistoryEmpty": { "description": "Shown when the track history list is empty." },
+
+  "trackHistoryError": "Could not load track history",
+  "@trackHistoryError": { "description": "Error message when fetching track history fails." },
+
+  "trackHistoryNowPlaying": "Currently playing",
+  "@trackHistoryNowPlaying": { "description": "Accessible label for the most recent track in the history (likely still playing)." },
+
+  "castToDevice": "Cast to speaker",
+  "@castToDevice": { "description": "Title for the cast device picker and accessible label for the cast button." },
+
+  "castDisconnect": "Disconnect",
+  "@castDisconnect": { "description": "Button label to stop casting and disconnect from the speaker." },
+
+  "castSearching": "Searching for speakers…",
+  "@castSearching": { "description": "Shown while scanning the network for UPnP media renderers." },
+
+  "castConnected": "Connected",
+  "@castConnected": { "description": "Label shown when actively casting to a speaker." },
+
+  "castNoDevices": "No speakers found on your network",
+  "@castNoDevices": { "description": "Shown when no UPnP devices are discovered." },
+
+  "castRefresh": "Search again",
+  "@castRefresh": { "description": "Accessible label for the button to re-scan for speakers." },
+
+  "castCastingTo": "Casting to {deviceName}",
+  "@castCastingTo": {
+    "description": "Status text showing which device we are casting to.",
+    "placeholders": { "deviceName": { "type": "String" } }
+  },
+
+  "castVolume": "Speaker volume",
+  "@castVolume": { "description": "Accessible label for the cast volume slider." },
+
+  "castGroupMembers": "{count, plural, =1{1 speaker} other{{count} speakers}}",
+  "@castGroupMembers": {
+    "description": "Subtitle showing how many speakers are in a Sonos group.",
+    "placeholders": { "count": { "type": "int" } }
+  },
+
+  "castVolumeDown": "Decrease volume",
+  "@castVolumeDown": { "description": "Accessible label for the volume down button when casting." },
+
+  "castVolumeUp": "Increase volume",
+  "@castVolumeUp": { "description": "Accessible label for the volume up button when casting." },
+
+  "castAdoptTitle": "RaBe is playing nearby",
+  "@castAdoptTitle": { "description": "Title for the dialog shown when a speaker is detected already streaming RaBe." },
+
+  "castAdoptMessage": "A speaker on your network is already streaming RaBe. Do you want to take control?",
+  "@castAdoptMessage": { "description": "Body text when a single device is found streaming RaBe." },
+
+  "castAdoptMessageMultiple": "Multiple speakers on your network are playing RaBe. Which one would you like to control?",
+  "@castAdoptMessageMultiple": { "description": "Body text when multiple devices are found streaming RaBe." },
+
+  "castAdoptTakeControl": "Take control",
+  "@castAdoptTakeControl": { "description": "Button label to adopt the detected speaker." },
+
+  "castAdoptDismiss": "Not now",
+  "@castAdoptDismiss": { "description": "Button label to dismiss the adopt dialog." },
+
+  "castAdoptPlayingRabe": "Playing RaBe",
+  "@castAdoptPlayingRabe": { "description": "Subtitle shown under a device name to indicate it is streaming RaBe." },
+
+  "castAdoptPlayingRabeArchive": "Playing RaBe Archive",
+  "@castAdoptPlayingRabeArchive": { "description": "Subtitle shown under a device name to indicate it is streaming RaBe archive content." },
+
+  "french": "Français",
+  "@french": { "description": "French language option." },
+
+  "appearance": "Appearance",
+  "@appearance": { "description": "Section title for visual appearance settings." },
+
+  "themeMode": "Theme",
+  "@themeMode": { "description": "Label for the light/dark theme setting." },
+
+  "themeModeSystem": "System default",
+  "@themeModeSystem": { "description": "Follow system light/dark mode." },
+
+  "themeModeLight": "Light",
+  "@themeModeLight": { "description": "Light theme option." },
+
+  "themeModeDark": "Dark",
+  "@themeModeDark": { "description": "Dark theme option." },
+
+  "accessibility": "Accessibility",
+  "@accessibility": { "description": "Section title for accessibility settings." },
+
+  "fontSize": "Font size",
+  "@fontSize": { "description": "Label for the font size setting." },
+
+  "fontSizeSmall": "Small",
+  "@fontSizeSmall": { "description": "Label for small font size." },
+
+  "fontSizeDefault": "Default",
+  "@fontSizeDefault": { "description": "Label for default font size." },
+
+  "fontSizeLarge": "Large",
+  "@fontSizeLarge": { "description": "Label for large font size." },
+
+  "fontSizeExtraLarge": "Extra large",
+  "@fontSizeExtraLarge": { "description": "Label for extra large font size." },
+
+  "dyslexiaFont": "Dyslexia-friendly font",
+  "@dyslexiaFont": { "description": "Toggle label for the OpenDyslexic font." },
+
+  "dyslexiaFontDescription": "Uses OpenDyslexic, a typeface designed to improve readability for people with dyslexia",
+  "@dyslexiaFontDescription": { "description": "Description text for the dyslexia font toggle." },
+
+  "fontSizeValue": "{percent}%",
+  "@fontSizeValue": {
+    "description": "Accessible value for the font size slider.",
+    "placeholders": { "percent": { "type": "int" } }
+  },
+
+  "selected": "Selected",
+  "@selected": { "description": "Accessible label indicating an item is selected." },
+
+  "visitRabeCh": "Visit rabe.ch",
+  "@visitRabeCh": { "description": "Accessible label for the rabe.ch link in the drawer." },
+
+  "playlists": "Playlists",
+  "@playlists": { "description": "Title for the playlists screen in the drawer and app bar." },
+
+  "playlistsEmpty": "No playlists yet",
+  "@playlistsEmpty": { "description": "Shown when the user has no playlists." },
+
+  "playlistsEmptyHint": "Save tracks you like during Klangbecken to your own playlists.",
+  "@playlistsEmptyHint": { "description": "Hint text below the empty playlists message." },
+
+  "playlistsError": "Could not load playlists",
+  "@playlistsError": { "description": "Error message when loading playlists fails." },
+
+  "playlistCreate": "New playlist",
+  "@playlistCreate": { "description": "Button or dialog title to create a new playlist." },
+
+  "playlistNameHint": "Playlist name",
+  "@playlistNameHint": { "description": "Hint text for the playlist name input field." },
+
+  "playlistNameRequired": "Please enter a name",
+  "@playlistNameRequired": { "description": "Validation error when playlist name is empty." },
+
+  "playlistRename": "Rename",
+  "@playlistRename": { "description": "Menu option to rename a playlist." },
+
+  "playlistDelete": "Delete",
+  "@playlistDelete": { "description": "Menu option to delete a playlist." },
+
+  "playlistDeleteConfirm": "Delete \"{name}\"? This cannot be undone.",
+  "@playlistDeleteConfirm": {
+    "description": "Confirmation message before deleting a playlist.",
+    "placeholders": { "name": { "type": "String" } }
+  },
+
+  "playlistSave": "Save",
+  "@playlistSave": { "description": "Button label to save changes." },
+
+  "playlistCancel": "Cancel",
+  "@playlistCancel": { "description": "Button label to cancel an action." },
+
+  "playlistEmpty": "This playlist is empty",
+  "@playlistEmpty": { "description": "Shown when a playlist has no tracks." },
+
+  "playlistEmptyHint": "Tap the heart button on the player to add tracks while Klangbecken is running.",
+  "@playlistEmptyHint": { "description": "Hint text below the empty playlist message." },
+
+  "playlistTrackCount": "{count, plural, =0{No tracks} =1{1 track} other{{count} tracks}}",
+  "@playlistTrackCount": {
+    "description": "Track count label for a playlist.",
+    "placeholders": { "count": { "type": "int" } }
+  },
+
+  "playlistRemoveTrack": "Remove track",
+  "@playlistRemoveTrack": { "description": "Accessible label for removing a track from a playlist." },
+
+  "playlistAddTo": "Add to playlist",
+  "@playlistAddTo": { "description": "Title of the add-to-playlist bottom sheet." },
+
+  "playlistAddToPlaylist": "Add to playlist",
+  "@playlistAddToPlaylist": { "description": "Button label on the player to add current track to a playlist." },
+
+  "playlistCreateAndAdd": "Create new playlist",
+  "@playlistCreateAndAdd": { "description": "Option in the add-to-playlist sheet to create a new playlist and add the track." },
+
+  "playlistTrackAdded": "Added to \"{name}\"",
+  "@playlistTrackAdded": {
+    "description": "Snackbar message after a track is added to a playlist.",
+    "placeholders": { "name": { "type": "String" } }
+  },
+
+  "playlistTrackFrom": "From {showName}",
+  "@playlistTrackFrom": {
+    "description": "Label showing which show the track was saved from.",
+    "placeholders": { "showName": { "type": "String" } }
+  },
+
+  "playlistTrackAddedOn": "Added {date}",
+  "@playlistTrackAddedOn": {
+    "description": "Label showing when the track was added to the playlist.",
+    "placeholders": { "date": { "type": "String" } }
+  },
+
+  "playlistColumnTitle": "Title",
+  "@playlistColumnTitle": { "description": "Column header for track title in playlist table view." },
+
+  "playlistColumnArtist": "Artist",
+  "@playlistColumnArtist": { "description": "Column header for artist in playlist table view." },
+
+  "playlistColumnShow": "Show",
+  "@playlistColumnShow": { "description": "Column header for show name in playlist table view." },
+
+  "playlistColumnAdded": "Added",
+  "@playlistColumnAdded": { "description": "Column header for added date in playlist table view." },
+
+  "history": "History",
+  "@history": { "description": "Title for the track history browser screen." },
+
+  "historyEmpty": "No tracks in history",
+  "@historyEmpty": { "description": "Shown when the track history is empty." },
+
+  "historyError": "Could not load track history",
+  "@historyError": { "description": "Error message when fetching track history fails." },
+
+  "historyRefresh": "Refresh",
+  "@historyRefresh": { "description": "Accessible label for the refresh button on the history screen." },
+
+  "historyAddToPlaylist": "Add to playlist",
+  "@historyAddToPlaylist": { "description": "Accessible label for adding a history track to a playlist." }
+}
