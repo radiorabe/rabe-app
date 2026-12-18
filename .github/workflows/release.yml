@@ -18,6 +18,7 @@ jobs:
     uses: $/.github/workflows/ci.yml
     permissions:
       contents: read
+      security-events: write # needed by the zizmor job in ci.yml
 
   android:
     name: Android APK
