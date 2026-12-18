@@ -152,7 +152,7 @@ modules:
       - install -Dm644 flatpak/icons/scalable/ch.rabe.app.svg /app/share/icons/hicolor/scalable/apps/ch.rabe.app.svg
     sources:
       - type: git
-        url: https://github.com/jon4hz/rabe-app.git
+        url: https://github.com/radiorabe/rabe-app.git
       - type: git
         url: https://github.com/flutter/flutter.git
         tag: 3.50.3
