@@ -25,7 +25,7 @@ Translations live in `lib/l10n/*.arb`. Architecture, design and accessibility co
 
 ### Flatpak
 
-The Linux build is packaged as a Flatpak using [flatpak-flutter](https://github.com/TheAppgineer/flatpak-flutter). Regenerate the offline manifest `ch.rabe.app.yml` whenever dependencies or the Flutter version in `flatpak-flutter.yml` change, then build and install it locally. The manifest fetches the app source from this GitHub repo at a pinned commit, so push your changes before regenerating:
+The Linux build is packaged as a Flatpak using [flatpak-flutter](https://github.com/TheAppgineer/flatpak-flutter). Regenerate the offline manifest `ch.rabe.app.yml` whenever dependencies or the Flutter version in `flatpak-flutter.yml` change, then build and install it locally. The manifest fetches the app source from this GitHub repo at a pinned commit, so push your changes before regenerating. `flatpak/foreign.json` provides the prebuilt SQLite library for the `sqlite3` package and is pinned to its version: when `sqlite3` changes in `pubspec.lock`, update the release tag, hashes and `download-<first 8 hash characters>` directories from the package's `lib/src/hook/asset_hashes.dart`.
 
 ```bash
 cd flatpak

@@ -157,7 +157,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/radiorabe/rabe-app.git
-        commit: a71a9ee57cfc54cdd2d9d52f8d010614c600e9dd
+        commit: 8f05668be7c64c5707f63b44b813ae52f256de88
       - generated/sources/pubspec.json
     modules:
       - generated/modules/flutter-sdk-3.50.3.json
